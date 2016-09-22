@@ -1,4 +1,4 @@
-Welcome to the documentation of the francine project.
+Welcome to the documentation on the francine project.
 
 # Pages
 
