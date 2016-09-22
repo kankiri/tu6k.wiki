@@ -1,3 +1,1 @@
-# Concept
-
-## General
+# General
