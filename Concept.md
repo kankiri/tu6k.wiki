@@ -15,3 +15,11 @@ An android consists of a physical body and software to control it.
 At first, development will focus on Francine's basic software.
 Therefore, development will happen from the highest control levels downwards (outwards).
 These parts of the software are called Francine's brain.
+
+# Francine's Brain
+
+The brain is a software program with defined input and output interfaces.
+It's purpose is to process incoming information on the environment and control Francine's external actors.
+A basic scheme can be found in this [image](images/external_interface_model.svg).
+
+![](images/external_interface_model.svg)
