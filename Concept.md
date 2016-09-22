@@ -22,4 +22,4 @@ The brain is a software program with defined input and output interfaces.
 It's purpose is to process incoming information on the environment and control Francine's external actors.
 A basic scheme can be found in this [image](images/external_interface_model.svg).
 
-![](images/external_interface_model.svg)
+<img src="images/external_interface_model.svg" alt="" height="400" >
