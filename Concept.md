@@ -50,3 +50,9 @@ All the layered modules form a loose pyramid in which the information flows upwa
 Superior modules have a bigger impact on the brains activity.
 One of the responsibilities of a module is to interpret the incoming information and categorize it into a known abstract class.
 This process is usually executed by a large number of submodules in parallel.
+
+
+## Road Map
+
+As with the whole project, the brains development happens from the highest layers downwards.
+These layers contain highly integrated modules that work on very abstract concepts.
