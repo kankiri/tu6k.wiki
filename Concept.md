@@ -21,5 +21,32 @@ These parts of the software are called Francine's brain.
 The brain is a software program with defined input and output interfaces.
 It's purpose is to process incoming information on the environment and control Francine's external actors.
 A basic scheme can be found in this [image](images/external_interface_model.svg).
+The "Black Box" rectangle corresponds to the brain.
+It is exclusively connected with the environment through two directional channels.
+These channels can, however, transport information from different origins and to different destinations.
 
-<img src="images/external_interface_model.svg" alt="" height="400" >
+## Abilities And Properties
+
+The brain can receive and process information about the environment and react accordingly.
+It issues commands to external actors to change the environment as required.
+It must be able to predict how its actions will influence the incoming signals in order to achieve that.
+It can plan its actions some time in advance.
+The brain recognises and remembers complex correlations between its input and output signals, even if they originate from various senses.
+It can take care of multiple simple tasks at once.
+It defines (alternating) goals and pursues them.
+These goals or desires can be influenced from outside of the brain.
+
+## Architecture
+
+The purpose of the brain is to process incoming information on the environment and control Francine's external actors.
+The incoming as well as the outgoing information is divided into different channels.
+These channels have different sources or end destinations.
+The brain provides a data processing module for each channel.
+These modules form the first and lowest layer.
+They send a combination of processed and original information to modules of higher layers.
+On the other hand, they also receive additional information from modules of the same and higher layers.
+Modules of higher layers follow the same rules but combine input from different channel-modules.
+All the layered modules form a loose pyramid in which the information flows upwards, downwards and sidewards in parallel.
+Superior modules have a bigger impact on the brains activity.
+One of the responsibilities of a module is to interpret the incoming information and categorize it into a known abstract class.
+This process is usually executed by a large number of submodules in parallel.
