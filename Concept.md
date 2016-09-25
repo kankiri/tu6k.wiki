@@ -27,14 +27,26 @@ These channels can, however, transport information from different origins and to
 
 ## Abilities And Properties
 
-The brain can receive and process information about the environment and react accordingly.
-It issues commands to external actors to change the environment as required.
-It must be able to predict how its actions will influence the incoming signals in order to achieve that.
-It can plan its actions some time in advance.
-The brain recognises and remembers complex correlations between its input and output signals, even if they originate from various senses.
-It can take care of multiple simple tasks at once.
-It defines (alternating) goals and pursues them.
-These goals or desires can be influenced from outside of the brain.
+* The brain can receive and process information about the environment and react accordingly.
+* It recognises distinct objects within the enviornment.
+* It issues commands to external actors to change the environment as required.
+  It must be able to predict how its actions will influence the incoming signals in order to achieve that.
+* It recognises and remembers complex correlations between its input and output signals, even if they originate from various senses.
+* It can plan its actions some time in advance.
+* It has a detailed and up-to-date model of its surroundings.
+  It knows its own place within this model.
+* It can make reasonable chioces when confronted with options.
+* It can recapitulate information received in the past.
+  The details of the stored information decrease over time, while the abstraction level rises.
+* It can take care of multiple simple tasks at once.
+* It defines (alternating) goals and pursues them.
+  These goals or desires can be influenced from outside of the brain.
+* It can find ways around opstacles to achieve its goals.
+* It updates its knowlegde to match changes in the environment.
+* It can transform information into another medium.
+* It can distinguish between import and common events.
+* It recognises inputs that are different but have a similar meaning.
+* It can explain the difference between objects.
 
 ## Architecture
 
