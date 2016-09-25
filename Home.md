@@ -5,3 +5,4 @@ Note: This is considered a long-term project that incorporates the latest scient
 # Pages
 
 * [[Concept|Concept]]
+* [[Mind|Mind]]

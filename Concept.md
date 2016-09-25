@@ -59,12 +59,15 @@ They send a combination of processed and original information to modules of high
 On the other hand, they also receive additional information from modules of the same and higher layers.
 Modules of higher layers follow the same rules but combine input from different channel-modules.
 All the layered modules form a loose pyramid in which the information flows upwards, downwards and sidewards in parallel.
-Superior modules have a bigger impact on the brains activity.
+Superior modules have a bigger impact on the brain's activity.
 One of the responsibilities of a module is to interpret the incoming information and categorize it into a known abstract class.
 This process is usually executed by a large number of submodules in parallel.
 
 
 ## Road Map
 
-As with the whole project, the brains development happens from the highest layers downwards.
+As with the whole project, the brain's development happens from the highest layers downwards.
 These layers contain highly integrated modules that work on very abstract concepts.
+They are called Francine's mind.
+A prototyp of the mind is developed on the [proto](../../tree/proto) branch.
+The mind's documentation can be found on a seperate wiki [[page|Mind]].
