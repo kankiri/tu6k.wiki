@@ -69,5 +69,5 @@ This process is usually executed by a large number of submodules in parallel.
 As with the whole project, the brain's development happens from the highest layers downwards.
 These layers contain highly integrated modules that work on very abstract concepts.
 They are called Francine's mind.
-A prototyp of the mind is developed on the [proto](../../tree/proto) branch.
+A prototyp of the mind is developed on the [proto](../tree/proto) branch.
 The mind's documentation can be found on a seperate wiki [[page|Mind]].
