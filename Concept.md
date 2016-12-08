@@ -63,7 +63,6 @@ Superior modules have a bigger impact on the brain's activity.
 One of the responsibilities of a module is to interpret the incoming information and categorize it into a known abstract class.
 This process is usually executed by a large number of submodules in parallel.
 
-
 ## Road Map
 
 As with the whole project, the brain's development happens from the highest layers downwards.
